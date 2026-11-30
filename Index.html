@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сервис и ремонт оборудования</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #f4f5f7;
+            color: #1f2937;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 16px;
+        }
+        .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            padding: 28px 24px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+            text-align: center;
+        }
+        .badge {
+            display: inline-block;
+            background: #eef2ff;
+            color: #3730a3;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 5px 12px;
+            border-radius: 999px;
+            margin-bottom: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        h1 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+        .subtitle {
+            font-size: 14px;
+            color: #4b5563;
+            line-height: 1.5;
+            margin-bottom: 22px;
+        }
+        .services {
+            text-align: left;
+            background: #f9fafb;
+            border-radius: 12px;
+            padding: 14px 16px;
+            margin-bottom: 24px;
+            font-size: 14px;
+            color: #374151;
+        }
+        .services ul {
+            list-style: none;
+        }
+        .services li {
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 6px;
+        }
+        .services li:last-child {
+            margin-bottom: 0;
+        }
+        .services li::before {
+            content: "•";
+            color: #2563eb;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 14px 20px;
+            border-radius: 12px;
+            transition: transform 0.1s ease, opacity 0.2s ease;
+        }
+        .btn:active {
+            transform: scale(0.98);
+        }
+        .btn-tg {
+            background-color: #24A1DE;
+            color: #ffffff;
+        }
+        .btn-max {
+            background-color: #5C42F5;
+            color: #ffffff;
+        }
+        .btn-call {
+            background-color: #16a34a;
+            color: #ffffff;
+        }
+        .footer-note {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #9ca3af;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="badge">Служба сервиса и ремонта</div>
+    <h1>Сломалось? Починим!</h1>
+    <p class="subtitle">Оперативный выезд, диагностика и ремонт оборудования для залов, салонов и дома.</p>
+
+    <div class="services">
+        <ul>
+            <li>Массажные кресла, кушетки и массажёры</li>
+            <li>Кардио- и силовые тренажёры</li>
+            <li>Мелкая бытовая техника и электроника</li>
+        </ul>
+    </div>
+
+    <div class="buttons">
+        <!-- ЗАМЕНИТЕ your_username на ваш ник в Telegram без @ -->
+        <a href="https://t.me.remontkreslakazan" class="btn btn-tg">
+            Написать в Telegram
+        </a>
+
+        <!-- ЗАМЕНИТЕ ссылку на ваш профиль/чат в MAX (или удалите этот блок, если не нужен) -->
+        <a href="https://max.ru/u/f9LHodD0cOKiDQ2bOA4UTHItN1kSGYC2v5FF9ZjDd9ZCiO7SRE7P-_FallQa" class="btn btn-max">
+            Написать в MAX
+        </a>
+
+        <!-- ЗАМЕНИТЕ +79000000000 на ваш номер телефона -->
+        <a href="tel:+79934033323" class="btn btn-call">
+            Позвонить: +7 (993) 403-33-23
+        </a>
+    </div>
+
+    <div class="footer-note">
+        Можете сразу отправить фото или видео поломки
+    </div>
+</div>
+
+</body>
+</html>
